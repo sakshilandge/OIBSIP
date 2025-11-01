@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Template with Double Borders</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+        }
+        
+        /* Outer border */
+        .outer-border {
+            border: 3px solid #2c3e50;
+            padding: 20px;
+            background-color: #ecf0f1;
+        }
+        
+        /* Inner border */
+        .inner-border {
+            border: 2px solid #3498db;
+            padding: 30px;
+            background-color: #ffffff;
+        }
+        
+        .email-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .email-header h1 {
+            color: #2c3e50;
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        
+        .email-header p {
+            color: #7f8c8d;
+            margin: 0;
+            font-size: 14px;
+        }
+        
+        .email-content {
+            color: #34495e;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        
+        .email-content p {
+            margin: 0 0 15px 0;
+        }
+        
+        .cta-button {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .cta-button a {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: #3498db;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button a:hover {
+            background-color: #2980b9;
+        }
+        
+        .email-footer {
+            text-align: center;
+            color: #95a5a6;
+            font-size: 12px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+        }
+        
+        .email-footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="outer-border">
+            <div class="inner-border">
+                <!-- Email Header -->
+                <div class="email-header">
+                    <h1>Welcome to Our Newsletter</h1>
+                    <p>Your monthly update is here!</p>
+                </div>
+                
+                <!-- Email Content -->
+                <div class="email-content">
+                    <p>Dear Valued Customer,</p>
+                    
+                    <p>We're excited to share our latest updates with you. This month has been incredible, and we have some amazing news to share!</p>
+                    
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    
+                    <p>Here are some highlights:</p>
+                    <ul>
+                        <li>New product launches coming soon</li>
+                        <li>Exclusive discounts for subscribers</li>
+                        <li>Upcoming events and webinars</li>
+                        <li>Customer success stories</li>
+                    </ul>
+                </div>
+                
+                <!-- Call to Action -->
+                <div class="cta-button">
+                    <a href="#" target="_blank">Learn More</a>
+                </div>
+                
+                <!-- Email Footer -->
+                <div class="email-footer">
+                    <p><strong>Company Name</strong></p>
+                    <p>123 Business Street, City, State 12345</p>
+                    <p>© 2025 All Rights Reserved</p>
+                    <p><a href="#" style="color: #3498db; text-decoration: none;">Unsubscribe</a> | <a href="#" style="color: #3498db; text-decoration: none;">View in Browser</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
